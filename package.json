@@ -18,11 +18,11 @@
 		"check": "oxfmt && oxlint --fix"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.8.0",
-		"@types/node": "^26.6.6",
-		"npm-run-all2": "^9.0.4",
+		"@cloudflare/vitest-plugin": "^1.9.2",
+		"@types/node": "^26.6.7",
+		"npm-run-all2": "^9.1.0",
 		"typescript": "^7.0.2",
-		"vitest": "~5.1.0",
-		"wrangler": "^4.160.1"
+		"vitest": "~5.1.1",
+		"wrangler": "^4.168.0"
 	}
 }
