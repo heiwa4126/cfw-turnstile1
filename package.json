@@ -15,7 +15,8 @@
 		"cf-typegen": "wrangler types",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-plugin": "^1.9.2",
