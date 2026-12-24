@@ -19,11 +19,11 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.12.1",
+		"@cloudflare/vitest-plugin": "^1.13.0",
 		"@types/node": "^26.6.12",
 		"npm-run-all2": "^9.1.0",
-		"typescript": "^7.0.2",
+		"typescript": "^7.1.2",
 		"vitest": "~5.1.2",
-		"wrangler": "^4.175.0"
+		"wrangler": "^4.176.0"
 	}
 }
